@@ -1,0 +1,20 @@
+{
+  "name": "user_agent",
+  "package": "user_agent",
+  "version": "1.0.0",
+  "title": "مكتبة user_agent — مكتبة user_agent للغة APL للغة APL",
+  "description": "مكتبة user_agent للغة APL. كلمات عربية للغة APL تلف حزمة user_agent.",
+  "entry": "user_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "user_agent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "user_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-user_agent"
+}
